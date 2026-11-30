@@ -1,0 +1,13 @@
+﻿/.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+CineVerse/.env
+cineverse.db
+CineVerse/cineverse.db
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.env
